@@ -28,7 +28,7 @@ metadata:
     release: prod-helm-guestbook
   name: prod-helm-guestbook
 spec:
-  replicas: 1
+  replicas: 3
   revisionHistoryLimit: 3
   selector:
     matchLabels:
@@ -41,7 +41,7 @@ spec:
         release: prod-helm-guestbook
     spec:
       containers:
-        - image: quay.io/argoprojlabs/argocd-e2e-container:0.1
+        - image: gcr.io/google-samples/gb-frontend:v5
           imagePullPolicy: IfNotPresent
           livenessProbe:
             httpGet:

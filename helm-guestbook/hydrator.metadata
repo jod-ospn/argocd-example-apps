@@ -1,6 +1,6 @@
 {
   "repoURL": "https://github.com/jod-ospn/argocd-example-apps",
-  "drySha": "94606b4f4426abfb59d610997d8a395258b8a767",
+  "drySha": "6e92ac774d3d261107fd807bca0f969e54e52209",
   "commands": [
     "helm template . --name-template prod-helm-guestbook --namespace prod --include-crds"
   ]
